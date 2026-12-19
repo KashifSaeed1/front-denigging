@@ -1804,7 +1804,6 @@ function update() {
   } else {
     snake.pop();
   }
-
   draw();
 }
 
