@@ -7334,4 +7334,4 @@ function endGame() {
   draw();
 }
 
-draw()
+draw();
