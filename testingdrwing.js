@@ -21992,7 +21992,7 @@ function draw() {
   ctx.fill();
 
   // Snake
-  snake.forEach((part, index) => {
+  snake.forEach((gitpart, index) => {
     ctx.fillStyle = index === 0 ? "#4ade80" : "#22c55e";
     ctx.fillRect(part.x * box + 1, part.y * box + 1, 18, 18);
   });
